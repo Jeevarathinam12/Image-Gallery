@@ -18,7 +18,7 @@ export default function App() {
     
     return (
         <>
-            <header className="mx-auto max-w-6xl px-3 pt-8 sm:px-5">
+            <header className="mx-auto max-w-6xl px-3 pt-8 sm:px-5 text-center">
                 <h1 className="text-2xl font-bold text-slate-900 sm:text-3xl">Image Gallery</h1>
                 <p className="text-slate-600 font-bold">Total Image - {images.length}</p>
             </header>
